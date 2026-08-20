@@ -1,0 +1,35 @@
+name: Update IFTA Rate Pack
+
+on:
+  schedule:
+    # Mondays 15:00 UTC — catch quarterly matrix posts
+    - cron: "0 15 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-rates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch IFTA matrix → current.json
+        run: python3 scripts/fetch_ifta_rates.py
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- rate-packs/current.json IFTALedger/Resources/RatePacks/current.json; then
+            echo "No rate pack changes"
+            exit 0
+          fi
+          git config user.name "ifta-rate-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add rate-packs/current.json IFTALedger/Resources/RatePacks/current.json
+          git commit -m "chore: update IFTA rate pack from official matrix"
+          git push

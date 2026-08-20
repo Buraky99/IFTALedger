@@ -1,0 +1,300 @@
+{
+  "id": "2026-Q2-v2",
+  "quarter": "2026-Q2",
+  "label": "Q2 2026 rate pack v2 \u2014 verify before filing",
+  "source": "IFTA Ledger maintained pack (illustrative until replaced with official matrix extract)",
+  "publishedAt": "2026-06-15T00:00:00Z",
+  "disclaimer": "Not an official IFTA filing. Verify rates with your base jurisdiction before filing.",
+  "rates": [
+    {
+      "code": "AL",
+      "ratePerGallon": 0.34,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "AR",
+      "ratePerGallon": 0.4,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "AZ",
+      "ratePerGallon": 0.23,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "CA",
+      "ratePerGallon": 0.25,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "CO",
+      "ratePerGallon": 0.39,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "CT",
+      "ratePerGallon": 0.19,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "DE",
+      "ratePerGallon": 0.3,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "FL",
+      "ratePerGallon": 0.39,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "GA",
+      "ratePerGallon": 0.29,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "IA",
+      "ratePerGallon": 0.31,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "ID",
+      "ratePerGallon": 0.34,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "IL",
+      "ratePerGallon": 0.42,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "IN",
+      "ratePerGallon": 0.19,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "KS",
+      "ratePerGallon": 0.26,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "KY",
+      "ratePerGallon": 0.32,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "LA",
+      "ratePerGallon": 0.34,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "MA",
+      "ratePerGallon": 0.35,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "MD",
+      "ratePerGallon": 0.38,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "ME",
+      "ratePerGallon": 0.39,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "MI",
+      "ratePerGallon": 0.18,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "MN",
+      "ratePerGallon": 0.23,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "MO",
+      "ratePerGallon": 0.24,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "MS",
+      "ratePerGallon": 0.28,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "MT",
+      "ratePerGallon": 0.29,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "NC",
+      "ratePerGallon": 0.38,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "ND",
+      "ratePerGallon": 0.39,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "NE",
+      "ratePerGallon": 0.4,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "NH",
+      "ratePerGallon": 0.18,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "NJ",
+      "ratePerGallon": 0.2,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "NM",
+      "ratePerGallon": 0.23,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "NV",
+      "ratePerGallon": 0.32,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "NY",
+      "ratePerGallon": 0.35,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "OH",
+      "ratePerGallon": 0.19,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "OK",
+      "ratePerGallon": 0.22,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "OR",
+      "ratePerGallon": 0.29,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "PA",
+      "ratePerGallon": 0.38,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "RI",
+      "ratePerGallon": 0.23,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "SC",
+      "ratePerGallon": 0.18,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "SD",
+      "ratePerGallon": 0.19,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "TN",
+      "ratePerGallon": 0.3,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "TX",
+      "ratePerGallon": 0.41,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "UT",
+      "ratePerGallon": 0.37,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "VA",
+      "ratePerGallon": 0.19,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "VT",
+      "ratePerGallon": 0.38,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "WA",
+      "ratePerGallon": 0.2,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "WI",
+      "ratePerGallon": 0.28,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "WV",
+      "ratePerGallon": 0.41,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "WY",
+      "ratePerGallon": 0.19,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "AB",
+      "ratePerGallon": 0.24,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "BC",
+      "ratePerGallon": 0.26,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "MB",
+      "ratePerGallon": 0.36,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "NB",
+      "ratePerGallon": 0.37,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "NL",
+      "ratePerGallon": 0.22,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "NS",
+      "ratePerGallon": 0.29,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "ON",
+      "ratePerGallon": 0.25,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "PE",
+      "ratePerGallon": 0.42,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "QC",
+      "ratePerGallon": 0.41,
+      "surchargePerGallon": 0.0
+    },
+    {
+      "code": "SK",
+      "ratePerGallon": 0.26,
+      "surchargePerGallon": 0.0
+    }
+  ]
+}

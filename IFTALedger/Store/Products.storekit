@@ -1,0 +1,45 @@
+{
+  "identifier" : "Products",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "14.99",
+      "familyShareable" : false,
+      "internalID" : "IFTLEDGER001",
+      "localizations" : [
+        {
+          "description" : "Unlock IFTA Ledger forever. Offline trip log, fuel log, quarterly reports, PDF and CSV export.",
+          "displayName" : "IFTA Ledger Unlock",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "IFTA Ledger'i kalici olarak acin. Cevrimdisi km kaydi, yakit kaydi, ceyrek raporlar, PDF ve CSV.",
+          "displayName" : "IFTA Ledger Acma",
+          "locale" : "tr_TR"
+        }
+      ],
+      "productID" : "com.iftledger.app.unlock",
+      "referenceName" : "IFTA Ledger Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "IFTLEDGERAPP",
+    "_developerTeamID" : "TEAMID",
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+
+    ]
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

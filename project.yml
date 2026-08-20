@@ -1,0 +1,75 @@
+name: IFTALedger
+options:
+  bundleIdPrefix: com.iftledger
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "16.0"
+  createIntermediateGroups: true
+  knownRegions:
+    - en
+    - tr
+    - Base
+settings:
+  BASE_SDK: iphoneos
+  SWIFT_VERSION: "5.0"
+  TARGETED_DEVICE_FAMILY: "1,2"
+  IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+targets:
+  IFTALedger:
+    type: application
+    platform: iOS
+    sources:
+      - path: IFTALedger
+        excludes:
+          - "**/*.md"
+    resources:
+      - path: IFTALedger/Resources
+      - path: IFTALedger/Assets.xcassets
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.iftledger.app
+      PRODUCT_NAME: IFTALedger
+      MARKETING_VERSION: "1.0.0"
+      CURRENT_PROJECT_VERSION: "1"
+      GENERATE_INFOPLIST_FILE: YES
+      INFOPLIST_KEY_CFBundleDisplayName: IFTA Ledger
+      INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+      INFOPLIST_KEY_UILaunchScreen_Generation: YES
+      INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+      INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+      INFOPLIST_KEY_NSUserNotificationsUsageDescription: Filing deadline reminders help you prepare quarterly IFTA reports on time.
+      INFOPLIST_KEY_LSRequiresIPhoneOS: YES
+      SWIFT_STRICT_CONCURRENCY: complete
+      DEVELOPMENT_TEAM: L5KC28CDD4
+      PRODUCT_MODULE_NAME: IFTALedger
+      ENABLE_TESTABILITY: YES
+      CODE_SIGN_STYLE: Automatic
+    entitlements:
+      path: IFTALedger/IFTALedger.entitlements
+  IFTALedgerTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: IFTALedgerTests
+    dependencies:
+      - target: IFTALedger
+    settings:
+      GENERATE_INFOPLIST_FILE: YES
+      PRODUCT_BUNDLE_IDENTIFIER: com.iftledger.app.tests
+      PRODUCT_MODULE_NAME: IFTALedgerTests
+      DEVELOPMENT_TEAM: L5KC28CDD4
+      CODE_SIGN_STYLE: Automatic
+      BUNDLE_LOADER: "$(TEST_HOST)"
+      TEST_HOST: "$(BUILT_PRODUCTS_DIR)/IFTALedger.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/IFTALedger"
+schemes:
+  IFTALedger:
+    build:
+      targets:
+        IFTALedger: all
+        IFTALedgerTests: [test]
+    run:
+      config: Debug
+      storeKitConfiguration: IFTALedger/Store/Products.storekit
+    test:
+      config: Debug
+      targets:
+        - IFTALedgerTests

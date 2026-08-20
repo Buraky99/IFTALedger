@@ -1,0 +1,649 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06410254F91447D2B11017AE /* Products.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 1B1F0668B307B62C001BC843 /* Products.storekit */; };
+		13E6A282BFF233F0423B4803 /* AppSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA7AFF7C4F6C85E7B88CBF66 /* AppSession.swift */; };
+		14B739F433A40A2D6746B38B /* UIComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A512FCE4D3A9FBCD2BACFBF /* UIComponents.swift */; };
+		1B7379CC3208B45806E1AAC8 /* MilesViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E217C1597ECAD13848D3C93 /* MilesViews.swift */; };
+		24A0461D4460A50263F04186 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F595F19577CD2F2A4391FAFE /* Localizable.xcstrings */; };
+		24BBEB8FD02AD1E7D2AD322F /* ReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C857BD166DD09C72E01E8509 /* ReportView.swift */; };
+		2ADD844FB218D3AC2CF471E2 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60140EA0911ECD0D4A037937 /* Models.swift */; };
+		320BB5E5FA22EB05BDEF0CD4 /* JurisdictionCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EEAFB5D4CEC4D10583C4835 /* JurisdictionCatalog.swift */; };
+		38ED6B270C75A12A90BD51FF /* TrialStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CF4A74627C79BC8B0CD4C98 /* TrialStore.swift */; };
+		49968106AA5219B997B6C9EB /* RateUpdateService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8979C031862E7B0D8DCF969B /* RateUpdateService.swift */; };
+		4FC0C8FDDFC7EF00E565117A /* IFTACalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F348BB5C36BD72F2BAE8FA /* IFTACalculator.swift */; };
+		536BD1079C36215C2A63EDD4 /* ExportServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFD9B3EADE35A54164896ADA /* ExportServices.swift */; };
+		54D75BB85B0DC225E6F07142 /* next.json in Resources */ = {isa = PBXBuildFile; fileRef = B2298EEFDD4611D13FDDFF3A /* next.json */; };
+		5DBAF2C8DA1D8EF4CAB84CA5 /* QuarterHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0802AF5B00E0DD87EDE16377 /* QuarterHelper.swift */; };
+		71D69E30625209A2E10FBC05 /* PurchaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAF35D4703823EFD6E90FAD1 /* PurchaseManager.swift */; };
+		7879B1604D9966212CDC632D /* RateApplyService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2371108F5212DABCEE93D68B /* RateApplyService.swift */; };
+		8495B2E3042F7BCD8B32D244 /* IFTACalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74DCAE3D28398F5B0DB862B0 /* IFTACalculatorTests.swift */; };
+		8F6AF90017ECC60A727069DD /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8BDD1815E4E8A69B6463739 /* MainTabView.swift */; };
+		A4E18E64BEC05DC161656F8E /* IFTALedgerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E67D142DB9376484E0066D5 /* IFTALedgerApp.swift */; };
+		B7247A642FEDF17CF1072B31 /* OnboardingViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 676132A14010E980A30FDA6C /* OnboardingViews.swift */; };
+		D629EB2C346029985A3E7B12 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B987E1391C750976346ECB2F /* SettingsView.swift */; };
+		D9375539B58DEA1E01CAB768 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69CE79AE49D87370822A0F29 /* HomeView.swift */; };
+		DC2856F5788BEA86BB41CB50 /* SeedDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4B024788533049BE341EF2A /* SeedDataService.swift */; };
+		E444B54749CB21C97ACF580B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C70C4E34A982C5F0A8BD16FD /* Assets.xcassets */; };
+		EF09DDC9F64524BA92DD15BA /* current.json in Resources */ = {isa = PBXBuildFile; fileRef = 12F8713097927300F5AB4392 /* current.json */; };
+		F0A69153F42E6E8F6CEA07C1 /* ReminderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A3A72D176B5BF2D3C89BFC5 /* ReminderService.swift */; };
+		F52B0616740327C9F41FCB43 /* FuelViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3D2F1F8757501D629D8C02 /* FuelViews.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EF7BDE4BC380FEF5019BE6BA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E93A52274E440F10714C9CEB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6A210CFCBD2C734B89F4CD49;
+			remoteInfo = IFTALedger;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		04EDF58C859E8166F967BE1F /* IFTALedgerTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = IFTALedgerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0802AF5B00E0DD87EDE16377 /* QuarterHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuarterHelper.swift; sourceTree = "<group>"; };
+		12F8713097927300F5AB4392 /* current.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = current.json; sourceTree = "<group>"; };
+		1B1F0668B307B62C001BC843 /* Products.storekit */ = {isa = PBXFileReference; path = Products.storekit; sourceTree = "<group>"; };
+		2371108F5212DABCEE93D68B /* RateApplyService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RateApplyService.swift; sourceTree = "<group>"; };
+		3A3A72D176B5BF2D3C89BFC5 /* ReminderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderService.swift; sourceTree = "<group>"; };
+		5A13C4C16B2B3408E9208EAA /* IFTALedger.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = IFTALedger.entitlements; sourceTree = "<group>"; };
+		5E67D142DB9376484E0066D5 /* IFTALedgerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IFTALedgerApp.swift; sourceTree = "<group>"; };
+		60140EA0911ECD0D4A037937 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		676132A14010E980A30FDA6C /* OnboardingViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingViews.swift; sourceTree = "<group>"; };
+		69CE79AE49D87370822A0F29 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		6E217C1597ECAD13848D3C93 /* MilesViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MilesViews.swift; sourceTree = "<group>"; };
+		74DCAE3D28398F5B0DB862B0 /* IFTACalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IFTACalculatorTests.swift; sourceTree = "<group>"; };
+		8979C031862E7B0D8DCF969B /* RateUpdateService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RateUpdateService.swift; sourceTree = "<group>"; };
+		8CF4A74627C79BC8B0CD4C98 /* TrialStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrialStore.swift; sourceTree = "<group>"; };
+		8EEAFB5D4CEC4D10583C4835 /* JurisdictionCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JurisdictionCatalog.swift; sourceTree = "<group>"; };
+		9A512FCE4D3A9FBCD2BACFBF /* UIComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIComponents.swift; sourceTree = "<group>"; };
+		AA3D2F1F8757501D629D8C02 /* FuelViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FuelViews.swift; sourceTree = "<group>"; };
+		B2298EEFDD4611D13FDDFF3A /* next.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = next.json; sourceTree = "<group>"; };
+		B987E1391C750976346ECB2F /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BAF35D4703823EFD6E90FAD1 /* PurchaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseManager.swift; sourceTree = "<group>"; };
+		C70C4E34A982C5F0A8BD16FD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C857BD166DD09C72E01E8509 /* ReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportView.swift; sourceTree = "<group>"; };
+		D8BDD1815E4E8A69B6463739 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		DA7AFF7C4F6C85E7B88CBF66 /* AppSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSession.swift; sourceTree = "<group>"; };
+		E2207B0B7A253105269EA87F /* IFTALedger.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = IFTALedger.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E7F348BB5C36BD72F2BAE8FA /* IFTACalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IFTACalculator.swift; sourceTree = "<group>"; };
+		F4B024788533049BE341EF2A /* SeedDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeedDataService.swift; sourceTree = "<group>"; };
+		F595F19577CD2F2A4391FAFE /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		FFD9B3EADE35A54164896ADA /* ExportServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportServices.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		20E480C246C1C3805FA60318 /* IFTALedger */ = {
+			isa = PBXGroup;
+			children = (
+				C70C4E34A982C5F0A8BD16FD /* Assets.xcassets */,
+				5A13C4C16B2B3408E9208EAA /* IFTALedger.entitlements */,
+				5E67D142DB9376484E0066D5 /* IFTALedgerApp.swift */,
+				F306B455D15604869238A184 /* Models */,
+				D647E7F701D960C8F4359664 /* Resources */,
+				B964A7FE2D65855E32FD1484 /* Services */,
+				D515055442B6ED88A34EB1AE /* Store */,
+				B975C237E40EED86EA9F166E /* Views */,
+			);
+			path = IFTALedger;
+			sourceTree = "<group>";
+		};
+		418E8B7320353B4371BA9EFA /* Fuel */ = {
+			isa = PBXGroup;
+			children = (
+				AA3D2F1F8757501D629D8C02 /* FuelViews.swift */,
+			);
+			path = Fuel;
+			sourceTree = "<group>";
+		};
+		4839903520C93647A4E7D9AE /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				9A512FCE4D3A9FBCD2BACFBF /* UIComponents.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		54D99410B6EE53563D5B4E55 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E2207B0B7A253105269EA87F /* IFTALedger.app */,
+				04EDF58C859E8166F967BE1F /* IFTALedgerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7332EAEC581228FD2B591686 /* Report */ = {
+			isa = PBXGroup;
+			children = (
+				C857BD166DD09C72E01E8509 /* ReportView.swift */,
+			);
+			path = Report;
+			sourceTree = "<group>";
+		};
+		73410F91EF59A56B66A3F095 = {
+			isa = PBXGroup;
+			children = (
+				20E480C246C1C3805FA60318 /* IFTALedger */,
+				81BCCC04C34E9AAFEB710751 /* IFTALedgerTests */,
+				54D99410B6EE53563D5B4E55 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		81BCCC04C34E9AAFEB710751 /* IFTALedgerTests */ = {
+			isa = PBXGroup;
+			children = (
+				74DCAE3D28398F5B0DB862B0 /* IFTACalculatorTests.swift */,
+			);
+			path = IFTALedgerTests;
+			sourceTree = "<group>";
+		};
+		886C35E2FB6173B05F7AE15D /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				B987E1391C750976346ECB2F /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		981923A19C7E183D56F30173 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				69CE79AE49D87370822A0F29 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		B964A7FE2D65855E32FD1484 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				DA7AFF7C4F6C85E7B88CBF66 /* AppSession.swift */,
+				FFD9B3EADE35A54164896ADA /* ExportServices.swift */,
+				E7F348BB5C36BD72F2BAE8FA /* IFTACalculator.swift */,
+				8EEAFB5D4CEC4D10583C4835 /* JurisdictionCatalog.swift */,
+				BAF35D4703823EFD6E90FAD1 /* PurchaseManager.swift */,
+				0802AF5B00E0DD87EDE16377 /* QuarterHelper.swift */,
+				2371108F5212DABCEE93D68B /* RateApplyService.swift */,
+				8979C031862E7B0D8DCF969B /* RateUpdateService.swift */,
+				3A3A72D176B5BF2D3C89BFC5 /* ReminderService.swift */,
+				F4B024788533049BE341EF2A /* SeedDataService.swift */,
+				8CF4A74627C79BC8B0CD4C98 /* TrialStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B975C237E40EED86EA9F166E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D8BDD1815E4E8A69B6463739 /* MainTabView.swift */,
+				4839903520C93647A4E7D9AE /* Components */,
+				418E8B7320353B4371BA9EFA /* Fuel */,
+				981923A19C7E183D56F30173 /* Home */,
+				F4F1374603014C5E0AFD69F6 /* Miles */,
+				F85F8A529A5142C6F086BB3E /* Onboarding */,
+				7332EAEC581228FD2B591686 /* Report */,
+				886C35E2FB6173B05F7AE15D /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D515055442B6ED88A34EB1AE /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				1B1F0668B307B62C001BC843 /* Products.storekit */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		D647E7F701D960C8F4359664 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F595F19577CD2F2A4391FAFE /* Localizable.xcstrings */,
+				DD50B185B21B43A7B894FD5F /* RatePacks */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		DD50B185B21B43A7B894FD5F /* RatePacks */ = {
+			isa = PBXGroup;
+			children = (
+				12F8713097927300F5AB4392 /* current.json */,
+				B2298EEFDD4611D13FDDFF3A /* next.json */,
+			);
+			path = RatePacks;
+			sourceTree = "<group>";
+		};
+		F306B455D15604869238A184 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				60140EA0911ECD0D4A037937 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		F4F1374603014C5E0AFD69F6 /* Miles */ = {
+			isa = PBXGroup;
+			children = (
+				6E217C1597ECAD13848D3C93 /* MilesViews.swift */,
+			);
+			path = Miles;
+			sourceTree = "<group>";
+		};
+		F85F8A529A5142C6F086BB3E /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				676132A14010E980A30FDA6C /* OnboardingViews.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		597D218C1C9171901FEA9104 /* IFTALedgerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2EEB895122B0FA627C37D7D4 /* Build configuration list for PBXNativeTarget "IFTALedgerTests" */;
+			buildPhases = (
+				9CF8B8917EB0EDDAA7CE888C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				48A91B5F1A61096E9F2C3CBB /* PBXTargetDependency */,
+			);
+			name = IFTALedgerTests;
+			packageProductDependencies = (
+			);
+			productName = IFTALedgerTests;
+			productReference = 04EDF58C859E8166F967BE1F /* IFTALedgerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6A210CFCBD2C734B89F4CD49 /* IFTALedger */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 235B91840EC7BD73F493229B /* Build configuration list for PBXNativeTarget "IFTALedger" */;
+			buildPhases = (
+				8324677A0B768B11ED8A3CBC /* Sources */,
+				6BF83D421310CC1BFEB937F8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IFTALedger;
+			packageProductDependencies = (
+			);
+			productName = IFTALedger;
+			productReference = E2207B0B7A253105269EA87F /* IFTALedger.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E93A52274E440F10714C9CEB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					597D218C1C9171901FEA9104 = {
+						DevelopmentTeam = L5KC28CDD4;
+						ProvisioningStyle = Automatic;
+					};
+					6A210CFCBD2C734B89F4CD49 = {
+						DevelopmentTeam = L5KC28CDD4;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 02AEA5F926E2E90DD25A6C1C /* Build configuration list for PBXProject "IFTALedger" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				tr,
+			);
+			mainGroup = 73410F91EF59A56B66A3F095;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 54D99410B6EE53563D5B4E55 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6A210CFCBD2C734B89F4CD49 /* IFTALedger */,
+				597D218C1C9171901FEA9104 /* IFTALedgerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6BF83D421310CC1BFEB937F8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E444B54749CB21C97ACF580B /* Assets.xcassets in Resources */,
+				24A0461D4460A50263F04186 /* Localizable.xcstrings in Resources */,
+				06410254F91447D2B11017AE /* Products.storekit in Resources */,
+				EF09DDC9F64524BA92DD15BA /* current.json in Resources */,
+				54D75BB85B0DC225E6F07142 /* next.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8324677A0B768B11ED8A3CBC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				13E6A282BFF233F0423B4803 /* AppSession.swift in Sources */,
+				536BD1079C36215C2A63EDD4 /* ExportServices.swift in Sources */,
+				F52B0616740327C9F41FCB43 /* FuelViews.swift in Sources */,
+				D9375539B58DEA1E01CAB768 /* HomeView.swift in Sources */,
+				4FC0C8FDDFC7EF00E565117A /* IFTACalculator.swift in Sources */,
+				A4E18E64BEC05DC161656F8E /* IFTALedgerApp.swift in Sources */,
+				320BB5E5FA22EB05BDEF0CD4 /* JurisdictionCatalog.swift in Sources */,
+				8F6AF90017ECC60A727069DD /* MainTabView.swift in Sources */,
+				1B7379CC3208B45806E1AAC8 /* MilesViews.swift in Sources */,
+				2ADD844FB218D3AC2CF471E2 /* Models.swift in Sources */,
+				B7247A642FEDF17CF1072B31 /* OnboardingViews.swift in Sources */,
+				71D69E30625209A2E10FBC05 /* PurchaseManager.swift in Sources */,
+				5DBAF2C8DA1D8EF4CAB84CA5 /* QuarterHelper.swift in Sources */,
+				7879B1604D9966212CDC632D /* RateApplyService.swift in Sources */,
+				49968106AA5219B997B6C9EB /* RateUpdateService.swift in Sources */,
+				F0A69153F42E6E8F6CEA07C1 /* ReminderService.swift in Sources */,
+				24BBEB8FD02AD1E7D2AD322F /* ReportView.swift in Sources */,
+				DC2856F5788BEA86BB41CB50 /* SeedDataService.swift in Sources */,
+				D629EB2C346029985A3E7B12 /* SettingsView.swift in Sources */,
+				38ED6B270C75A12A90BD51FF /* TrialStore.swift in Sources */,
+				14B739F433A40A2D6746B38B /* UIComponents.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9CF8B8917EB0EDDAA7CE888C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8495B2E3042F7BCD8B32D244 /* IFTACalculatorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		48A91B5F1A61096E9F2C3CBB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6A210CFCBD2C734B89F4CD49 /* IFTALedger */;
+			targetProxy = EF7BDE4BC380FEF5019BE6BA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1D5A548BD1EBA8BA93DB9CCD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = IFTALedger/IFTALedger.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L5KC28CDD4;
+				ENABLE_TESTABILITY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "IFTA Ledger";
+				INFOPLIST_KEY_LSRequiresIPhoneOS = YES;
+				INFOPLIST_KEY_NSUserNotificationsUsageDescription = "Filing deadline reminders help you prepare quarterly IFTA reports on time.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iftledger.app;
+				PRODUCT_MODULE_NAME = IFTALedger;
+				PRODUCT_NAME = IFTALedger;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		26E7648D4754A5F3AD383DDC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				BASE_SDK = iphoneos;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		55DB75D55316B205DC5BE0D5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = L5KC28CDD4;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.iftledger.app.tests;
+				PRODUCT_MODULE_NAME = IFTALedgerTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IFTALedger.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/IFTALedger";
+			};
+			name = Debug;
+		};
+		8D070753F787700AA07098D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = IFTALedger/IFTALedger.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L5KC28CDD4;
+				ENABLE_TESTABILITY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "IFTA Ledger";
+				INFOPLIST_KEY_LSRequiresIPhoneOS = YES;
+				INFOPLIST_KEY_NSUserNotificationsUsageDescription = "Filing deadline reminders help you prepare quarterly IFTA reports on time.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.iftledger.app;
+				PRODUCT_MODULE_NAME = IFTALedger;
+				PRODUCT_NAME = IFTALedger;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B4818992A9C6E55E4F19504B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				BASE_SDK = iphoneos;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C645A06B6740EDE533A5753C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = L5KC28CDD4;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.iftledger.app.tests;
+				PRODUCT_MODULE_NAME = IFTALedgerTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IFTALedger.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/IFTALedger";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		02AEA5F926E2E90DD25A6C1C /* Build configuration list for PBXProject "IFTALedger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				26E7648D4754A5F3AD383DDC /* Debug */,
+				B4818992A9C6E55E4F19504B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		235B91840EC7BD73F493229B /* Build configuration list for PBXNativeTarget "IFTALedger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8D070753F787700AA07098D7 /* Debug */,
+				1D5A548BD1EBA8BA93DB9CCD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2EEB895122B0FA627C37D7D4 /* Build configuration list for PBXNativeTarget "IFTALedgerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				55DB75D55316B205DC5BE0D5 /* Debug */,
+				C645A06B6740EDE533A5753C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E93A52274E440F10714C9CEB /* Project object */;
+}
