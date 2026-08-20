@@ -42,7 +42,7 @@ enum RateUpdateError: LocalizedError {
 enum RateUpdateService {
     /// Replace with your GitHub raw / CDN URL after pushing `rate-packs/current.json`.
     static var remoteURL: URL? {
-        URL(string: "https://raw.githubusercontent.com/burakkocatepe/IFTALedger/main/rate-packs/current.json")
+        URL(string: "https://raw.githubusercontent.com/Buraky99/IFTALedger/main/rate-packs/current.json")
     }
 
     private static let appliedPackIdKey = "iftledger.rates.appliedPackId"
