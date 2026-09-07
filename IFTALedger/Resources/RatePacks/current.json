@@ -1,15 +1,15 @@
 {
-  "id": "2026-Q2-v3",
-  "quarter": "2026-Q2",
-  "label": "Q2 2026 IFTA Special Diesel (US$) \u2014 verify before filing",
-  "source": "Official IFTA matrix XML 2Q2026 via iftach.org",
-  "publishedAt": "2026-08-20T22:20:02Z",
-  "contentHash": "cdcbd1ec",
+  "id": "2026-Q3-v1",
+  "quarter": "2026-Q3",
+  "label": "Q3 2026 IFTA Special Diesel (US$) \u2014 verify before filing",
+  "source": "Official IFTA matrix XML 3Q2026 via iftach.org",
+  "publishedAt": "2026-09-07T19:04:32Z",
+  "contentHash": "8350065b",
   "disclaimer": "Derived from the public IFTA Tax Rate Matrix (Special Diesel, US$ column). Not an official filing. Some jurisdictions have footnote/surcharge rules \u2014 verify with your base jurisdiction before filing.",
   "rates": [
     {
       "code": "AB",
-      "ratePerGallon": 0.3596,
+      "ratePerGallon": 0.3519,
       "surchargePerGallon": 0.0
     },
     {
@@ -29,22 +29,22 @@
     },
     {
       "code": "BC",
-      "ratePerGallon": 0.415,
+      "ratePerGallon": 0.406,
       "surchargePerGallon": 0.0
     },
     {
       "code": "CA",
-      "ratePerGallon": 0.971,
+      "ratePerGallon": 0.979,
       "surchargePerGallon": 0.0
     },
     {
       "code": "CO",
-      "ratePerGallon": 0.325,
+      "ratePerGallon": 0.335,
       "surchargePerGallon": 0.0
     },
     {
       "code": "CT",
-      "ratePerGallon": 0.489,
+      "ratePerGallon": 0.499,
       "surchargePerGallon": 0.0
     },
     {
@@ -104,12 +104,12 @@
     },
     {
       "code": "MB",
-      "ratePerGallon": 0.3458,
+      "ratePerGallon": 0.3383,
       "surchargePerGallon": 0.0
     },
     {
       "code": "MD",
-      "ratePerGallon": 0.4675,
+      "ratePerGallon": 0.4745,
       "surchargePerGallon": 0.0
     },
     {
@@ -134,7 +134,7 @@
     },
     {
       "code": "MS",
-      "ratePerGallon": 0.21,
+      "ratePerGallon": 0.24,
       "surchargePerGallon": 0.0
     },
     {
@@ -144,7 +144,7 @@
     },
     {
       "code": "NB",
-      "ratePerGallon": 0.4274,
+      "ratePerGallon": 0.4182,
       "surchargePerGallon": 0.0
     },
     {
@@ -174,7 +174,7 @@
     },
     {
       "code": "NL",
-      "ratePerGallon": 0.2628,
+      "ratePerGallon": 0.2572,
       "surchargePerGallon": 0.0
     },
     {
@@ -184,7 +184,7 @@
     },
     {
       "code": "NS",
-      "ratePerGallon": 0.426,
+      "ratePerGallon": 0.4168,
       "surchargePerGallon": 0.0
     },
     {
@@ -209,7 +209,7 @@
     },
     {
       "code": "ON",
-      "ratePerGallon": 0.249,
+      "ratePerGallon": 0.2436,
       "surchargePerGallon": 0.0
     },
     {
@@ -224,12 +224,12 @@
     },
     {
       "code": "PE",
-      "ratePerGallon": 0.3914,
+      "ratePerGallon": 0.383,
       "surchargePerGallon": 0.0
     },
     {
       "code": "QC",
-      "ratePerGallon": 0.5588,
+      "ratePerGallon": 0.5468,
       "surchargePerGallon": 0.0
     },
     {
@@ -249,7 +249,7 @@
     },
     {
       "code": "SK",
-      "ratePerGallon": 0.415,
+      "ratePerGallon": 0.406,
       "surchargePerGallon": 0.0
     },
     {
@@ -279,7 +279,7 @@
     },
     {
       "code": "WA",
-      "ratePerGallon": 0.584,
+      "ratePerGallon": 0.595,
       "surchargePerGallon": 0.0
     },
     {
